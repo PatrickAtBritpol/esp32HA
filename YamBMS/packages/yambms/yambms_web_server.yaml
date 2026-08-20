@@ -27,7 +27,7 @@ web_server:
   log: true
   # ota: false
   auth:
-    username: !secret ${hostname}__web_server_username
+    username: !secret yambms__web_server_username
     password: !secret yambms__web_server_password
   # Sorting groups
   sorting_groups:
